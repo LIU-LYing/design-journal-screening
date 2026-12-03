@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this pipeline in academic work, please cite it as below."
+title: design-journal-screening
+abstract: >-
+  A Python pipeline that screens the full text of four design journals
+  (Design Studies, Design Issues, Journal of Design History, International
+  Journal of Art & Design Education) for education-related articles and
+  exports reproducible screening workbooks.
+authors:
+  - family-names: Liu
+    given-names: Ying
+    name: 刘滢
+version: 1.0.0
+date-released: "2026-12-03"
+license: MIT

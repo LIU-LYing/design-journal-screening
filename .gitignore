@@ -1,0 +1,21 @@
+# derived data and local corpora
+work/
+corpus/
+out/
+
+# generated workbooks
+*.xlsx
+*.xls
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
