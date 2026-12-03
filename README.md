@@ -8,11 +8,17 @@ published so the counts can be reproduced and audited.
 
 | Output | Rule | Articles* | Workbook |
 |---|---|---:|---|
-| First pass | `educat* / train* / teach* / learn* / drill*` (IJA&DE uses `design`) | 1,852 | `设计学四刊_关键词文献筛选表.xlsx` |
-| Second pass A | the 50 terms in `data/words2.txt` | 1,737 | `设计学四刊_二次筛选_分刊表.xlsx` |
-| Second pass B | 54 "design education / design history teaching" phrases | 711 | `设计学四刊_二次筛选_设计教育词表.xlsx` |
+| First pass | `educat* / train* / teach* / learn* / drill*` (IJA&DE uses `design`) | 1,852 | [设计学四刊_关键词文献筛选表.xlsx](results/设计学四刊_关键词文献筛选表.xlsx) |
+| Second pass A | the 50 terms in `data/words2.txt` | 1,737 | [设计学四刊_二次筛选_分刊表.xlsx](results/设计学四刊_二次筛选_分刊表.xlsx) |
+| Second pass B | 54 "design education / design history teaching" phrases | 711 | [设计学四刊_二次筛选_设计教育词表.xlsx](results/设计学四刊_二次筛选_设计教育词表.xlsx) |
 
 \* counts from the November 2025 corpus snapshot (four journals, 2015–2025).
+
+The three workbooks from that snapshot are committed under `results/`, exactly
+as the pipeline produced them, so the counts can be checked without re-running
+anything. Sheet layouts, per-journal tallies and SHA-256 checksums are in
+[`results/README.md`](results/README.md). They contain bibliographic metadata
+only — no article full texts.
 
 ## Journals and corpus layout
 
@@ -125,5 +131,6 @@ crossref_*.json ──06 match──► matched3.json ──07 compose──► 
 
 ## License
 
-MIT for the code (see `LICENSE`). The term lists in `data/` are released under
-CC BY 4.0. Article full texts are not included.
+MIT for the code (see `LICENSE`). The term lists in `data/` and the screening
+tables in `results/` are released under CC BY 4.0. Article full texts are not
+included; the workbooks carry bibliographic metadata only.

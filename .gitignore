@@ -3,9 +3,10 @@ work/
 corpus/
 out/
 
-# generated workbooks
+# generated workbooks (the committed snapshot under results/ is exempt)
 *.xlsx
 *.xls
+!results/*.xlsx
 
 # python
 __pycache__/
