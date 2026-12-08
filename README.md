@@ -129,8 +129,17 @@ crossref_*.json ──06 match──► matched3.json ──07 compose──► 
 3. Point `DI_SRC` at the curated Design Issues 2024–25 folder, or leave it
    unset to skip steps 10–11.
 
+## Supplementary materials
+
+`supplementary/` carries the supporting documents of the design-education
+keyword study: the 677-article corpus (1980s–2020s) with per-article keywords
+and TF-IDF weights, the expert coding consent script, the unified coding
+dictionary (677 rows) and Appendix A with the three-level coding of 661
+keywords. Details in [`supplementary/README.md`](supplementary/README.md).
+
 ## License
 
-MIT for the code (see `LICENSE`). The term lists in `data/` and the screening
-tables in `results/` are released under CC BY 4.0. Article full texts are not
-included; the workbooks carry bibliographic metadata only.
+MIT for the code (see `LICENSE`). The term lists in `data/`, the screening
+tables in `results/` and the documents in `supplementary/` are released under
+CC BY 4.0. Article full texts are not included; the workbooks carry
+bibliographic metadata only.
