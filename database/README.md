@@ -12,9 +12,13 @@ one folder per stage, the stage's script and its output side by side.
 | `5 Hotspot trends/` | Hotspot categories by year | — | `Literature list by major category and sub-category.xlsx`, `Sub-topic article counts and shares by year (1).xlsx` |
 | `6 Topic diversity analysis/` | Sub-topic distribution and SDI | — | `Copy of 107_sub-topic distribution and SDI across five stages.xlsx`, `SDI_overall_five stages.xlsx`, `SDI trend regression_transformed.xlsx` |
 
-Loose files at this level — `Keywords and TF-IDF values.docx` and
-`Top 100 keywords per cluster.xlsx` — summarise the keyword extraction across
-the whole corpus.
+Three files sit at this level and belong to no single stage:
+
+| File | Content |
+|---|---|
+| `EN_Major_Mid_Sub_by_article.docx` | Article-level coding: major theme (BC), mid-level theme (MC) and the article's sub-theme preceded by its ID, one row per article (677 rows). |
+| `Keywords and TF-IDF values.docx` | Keyword and TF-IDF summary across the whole corpus. |
+| `Top 100 keywords per cluster.xlsx` | The top 100 keywords of each cluster. |
 
 ## Running the scripts
 
