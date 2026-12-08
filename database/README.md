@@ -46,9 +46,10 @@ arguments.
   before publication; the content is unchanged.
 - **Replaced on 8 December 2026** with the authors' revised export: the numeric
   prefixes were dropped from the script and workbook names (`01_`, `02_`, `03_`,
-  `13_`, `108_`, `130_`), and two documentation sheets were removed upstream —
-  `Overview` in `TFIDF_Keywords_EN.xlsx` and `Notes` in
-  `SDI trend regression_transformed.xlsx`. Every data sheet and every other file
-  is identical to the previous upload.
+  `13_`, `108_`, `130_`), and three documentation sheets were removed upstream —
+  `Overview` in `TFIDF_Keywords_EN.xlsx`, `Notes` and `02_Interpretation` in
+  `SDI trend regression_transformed.xlsx`, which now holds only
+  `01_Regression results`. Every data sheet and every other file is identical to
+  the previous upload.
 
 Licence: CC BY 4.0 — see the repository [`LICENSE`](../LICENSE).
