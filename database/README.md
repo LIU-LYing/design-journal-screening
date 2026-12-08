@@ -5,12 +5,12 @@ one folder per stage, the stage's script and its output side by side.
 
 | Folder | Stage | Script | Output |
 |---|---|---|---|
-| `1 Secondary screening based on search terms/` | Keyword screening of the full texts | `initial screening/01_Journal screening.py`, `secondary screening/02_Journal screening2.py` | `screening details.xlsx`, `secondary screening details.xlsx` |
-| `2 Keyword Extraction/` | Noun/adjective extraction and TF-IDF | `03_text preprocessing and TF-IDF.py` | `design history/issues/studies keywords.xlsx`, `ijade keywords.csv`, `TF-IDF top 50 keywords.csv`, `13_TFIDF_Keywords_EN.xlsx` |
+| `1 Secondary screening based on search terms/` | Keyword screening of the full texts | `initial screening/Journal screening.py`, `secondary screening/Journal screening2.py` | `screening details.xlsx`, `secondary screening details.xlsx` |
+| `2 Keyword Extraction/` | Noun/adjective extraction and TF-IDF | `text preprocessing and TF-IDF.py` | `design history/issues/studies keywords.xlsx`, `ijade keywords.csv`, `TF-IDF top 50 keywords.csv`, `TFIDF_Keywords_EN.xlsx` |
 | `3 Capped Stratified Sampling/` | Capped stratified quota sampling (journal × decade) | `sampling stratified quota.py` | produces the 677-article sample |
 | `4 Stage-level article counts and word frequencies/` | Per-stage word frequencies | — | `Keyword comparison across stages incl. 1980s.xlsx`, `Top 50 keywords per stage by mean TF-IDF.docx` |
 | `5 Hotspot trends/` | Hotspot categories by year | — | `Literature list by major category and sub-category.xlsx`, `Sub-topic article counts and shares by year (1).xlsx` |
-| `6 Topic diversity analysis/` | Sub-topic distribution and SDI | — | `Copy of 107_sub-topic distribution and SDI across five stages.xlsx`, `130_SDI_overall_five stages.xlsx`, `108_SDI trend regression_transformed.xlsx` |
+| `6 Topic diversity analysis/` | Sub-topic distribution and SDI | — | `Copy of 107_sub-topic distribution and SDI across five stages.xlsx`, `SDI_overall_five stages.xlsx`, `SDI trend regression_transformed.xlsx` |
 
 Loose files at this level — `Keywords and TF-IDF values.docx` and
 `Top 100 keywords per cluster.xlsx` — summarise the keyword extraction across
@@ -22,9 +22,9 @@ Each script carries its usage and requirements in its module docstring. From the
 stage folder:
 
 ```bash
-python "01_Journal screening.py"
-python "02_Journal screening2.py"
-python "03_text preprocessing and TF-IDF.py"
+python "Journal screening.py"
+python "Journal screening2.py"
+python "text preprocessing and TF-IDF.py"
 python "sampling stratified quota.py"
 ```
 
@@ -44,5 +44,11 @@ arguments.
   the repository can be checked against the paper.
 - Office metadata (`dc:creator`, `cp:lastModifiedBy`, company fields) was cleared
   before publication; the content is unchanged.
+- **Replaced on 8 December 2026** with the authors' revised export: the numeric
+  prefixes were dropped from the script and workbook names (`01_`, `02_`, `03_`,
+  `13_`, `108_`, `130_`), and two documentation sheets were removed upstream —
+  `Overview` in `TFIDF_Keywords_EN.xlsx` and `Notes` in
+  `SDI trend regression_transformed.xlsx`. Every data sheet and every other file
+  is identical to the previous upload.
 
 Licence: CC BY 4.0 — see the repository [`LICENSE`](../LICENSE).
