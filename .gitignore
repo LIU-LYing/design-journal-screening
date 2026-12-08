@@ -1,20 +1,6 @@
-# derived data and local corpora
-work/
-corpus/
-out/
-
-# generated workbooks (the committed snapshot under results/ is exempt)
+# the coding dictionary is an .xlsx and must stay in the package
 *.xlsx
-*.xls
-!results/*.xlsx
 !supplementary/*.xlsx
-
-# python
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-*.egg-info/
 
 # macOS / editors
 .DS_Store

@@ -39,4 +39,4 @@ Education Research (1980s–2025)"*.
   screening-protocol summary table were dropped upstream. The 41-row coding
   table itself is identical to the previous file.
 
-Licence: CC BY 4.0, as for the screening tables in `results/`.
+Licence: CC BY 4.0 — see the repository [`LICENSE`](../LICENSE).
