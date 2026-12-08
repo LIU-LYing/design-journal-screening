@@ -1,6 +1,7 @@
-# the coding dictionary is an .xlsx and must stay in the package
+# the data package ships .xlsx workbooks; keep them despite the broad rule
 *.xlsx
 !supplementary/*.xlsx
+!database/**/*.xlsx
 
 # macOS / editors
 .DS_Store

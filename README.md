@@ -18,6 +18,23 @@ Public data package for the study
 [`supplementary/README.md`](supplementary/README.md) documents provenance,
 per-file detail and the metadata handling.
 
+## Analysis database
+
+[`database/`](database/README.md) holds the working database as the analysis was
+run: six numbered stages, each with its script and output side by side.
+
+| Folder | Stage |
+|---|---|
+| `1 Secondary screening based on search terms/` | keyword screening of the full texts, round one and two |
+| `2 Keyword Extraction/` | noun/adjective extraction and TF-IDF, per journal |
+| `3 Capped Stratified Sampling/` | the journal × decade sampling that produced the 677-article sample |
+| `4 Stage-level article counts and word frequencies/` | per-stage word frequencies |
+| `5 Hotspot trends/` | hotspot categories by year |
+| `6 Topic diversity analysis/` | sub-topic distribution and SDI |
+
+[`database/README.md`](database/README.md) lists every script, its output and its
+dependencies.
+
 ## Corpus composition
 
 | Decade | Articles |
