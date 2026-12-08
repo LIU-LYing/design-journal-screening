@@ -16,7 +16,7 @@ Three files sit at this level and belong to no single stage:
 
 | File | Content |
 |---|---|
-| `EN_Major_Mid_Sub_by_article.docx` | Article-level coding: major theme (BC), mid-level theme (MC) and the article's sub-theme preceded by its ID, one row per article (677 rows). |
+| `Major_Mid_Sub_by_article.docx` | Article-level coding: major theme (BC), mid-level theme (MC) and the article's sub-theme preceded by its ID, one row per article (677 rows). |
 | `Keywords and TF-IDF values.docx` | Keyword and TF-IDF summary across the whole corpus. |
 | `Top 100 keywords per cluster.xlsx` | The top 100 keywords of each cluster. |
 
