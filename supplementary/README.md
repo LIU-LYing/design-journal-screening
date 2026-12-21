@@ -6,10 +6,12 @@ Education Research (1980s–2025)"*.
 
 | File | Content |
 |---|---|
-| `01_basic_corpus.docx` | The 677-article corpus as five decade tables (1980s–2020s). Each row gives journal, period, year, title, keywords and the article's TF-IDF weight; the 1980s table lists the top 20 keywords per article, the later tables the full keyword list. |
-| `02_verbal_informed_consent_script.docx` | The consent script read to expert coders before each session. |
-| `03_unified_coding_dictionary.xlsx` | The unified coding dictionary, one row per article: `Serial number, Journal, Year, Title, Code` (677 rows). |
-| `04_appendix_a_three_level_coding.docx` | Appendix A — three-level coding (BC = major theme, IC = sub-theme, SC = sub-sub-theme) of the design-education keywords. |
+| `1, Basic Corpus(The 677 Articles, Top 20 Keywords, and Their Corresponding TF-IDF weights).docx` | The 677-article corpus as five decade tables (1980s–2020s): journal, period, year, title, keywords and the article's TF-IDF weight. |
+| `2, Unified Coding Dictionary.xlsx` | The unified coding dictionary — one row per article: `Serial number, Journal, Year, Title, Code` (677 rows). |
+| `3, A Three-level coding of global design education keywords.docx` | Appendix A — three-level coding (BC = major theme, IC = sub-theme, SC = sub-sub-theme) of the design-education keywords (41-row coding table). |
+
+The expert-session consent script now sits with the chapter it belongs to:
+[`../database/4.2 Keyword Extraction/2, Verbal Informed Consent Script.docx`](../database/4.2%20Keyword%20Extraction/2,%20Verbal%20Informed%20Consent%20Script.docx).
 
 ## Corpus composition
 
@@ -24,19 +26,9 @@ Education Research (1980s–2025)"*.
 
 ## Notes
 
-- **Metadata**: the Office documents were exported from the authors' machines and
-  carried author addresses in `docProps`. These have been cleared; `dc:creator`
-  and `cp:lastModifiedBy` now read `Public Repository`. Document content is
-  otherwise unchanged, byte for byte.
-- **The consent script keeps one address on purpose** — the paragraph that tells
-  participants how to reach the corresponding researcher. It is part of the
-  instrument, not of the document metadata.
-- **No participant data** is included: `02_…consent_script.docx` is the blank
-  instrument, and the coding sessions were recorded as anonymised written notes
-  only.
-- **`04_…` was replaced on 8 December 2026** with the revised version supplied by
-  the authors: the `附录A-1` label, the duplicated heading line and the
-  screening-protocol summary table were dropped upstream. The 41-row coding
-  table itself is identical to the previous file.
+- **Metadata**: author identifiers in the Office file properties were cleared;
+  `dc:creator` and `cp:lastModifiedBy` read `Public Repository`.
+- **Not included**: the 677 full-text article files and the 289 title+body sample
+  files are licensed material and are not redistributed here.
 
 Licence: CC BY 4.0 — see the repository [`LICENSE`](../LICENSE).

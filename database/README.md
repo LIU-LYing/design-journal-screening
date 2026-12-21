@@ -1,59 +1,46 @@
 # Analysis database
 
-The working database behind the study, exported exactly as the analysis was run:
-one folder per stage, the stage's script and its output side by side.
+The working database behind the study, organised by the chapter and section of
+the paper it belongs to. Each folder holds the scripts and the outputs of that
+step.
 
-| Folder | Stage | Script | Output |
-|---|---|---|---|
-| `1 Secondary screening based on search terms/` | Keyword screening of the full texts | `initial screening/Journal screening.py`, `secondary screening/Journal screening2.py` | `screening details.xlsx`, `secondary screening details.xlsx` |
-| `2 Keyword Extraction/` | Noun/adjective extraction and TF-IDF | `text preprocessing and TF-IDF.py` | `design history/issues/studies keywords.xlsx`, `ijade keywords.csv`, `TF-IDF top 50 keywords.csv`, `TFIDF_Keywords_EN.xlsx` |
-| `3 Capped Stratified Sampling/` | Capped stratified quota sampling (journal × decade) | `sampling stratified quota.py` | produces the 677-article sample |
-| `4 Stage-level article counts and word frequencies/` | Per-stage word frequencies | — | `Keyword comparison across stages incl. 1980s.xlsx`, `Top 50 keywords per stage by mean TF-IDF.docx` |
-| `5 Hotspot trends/` | Hotspot categories by year | — | `Literature list by major category and sub-category.xlsx`, `Sub-topic article counts and shares by year (1).xlsx` |
-| `6 Topic diversity analysis/` | Sub-topic distribution and SDI | — | `Copy of 107_sub-topic distribution and SDI across five stages.xlsx`, `SDI_overall_five stages.xlsx`, `SDI trend regression_transformed.xlsx` |
-
-Three files sit at this level and belong to no single stage:
-
-| File | Content |
+| Folder | Outputs and scripts |
 |---|---|
-| `Major_Mid_Sub_by_article.docx` | Article-level coding: major theme (BC), mid-level theme (MC) and the article's sub-theme preceded by its ID, one row per article (677 rows). |
-| `Keywords and TF-IDF values.docx` | Keyword and TF-IDF summary across the whole corpus. |
-| `Top 100 keywords per cluster.xlsx` | The top 100 keywords of each cluster. |
+| `4 Secondary screening based on search terms/` | `1. initial screening/` — `Journal screening.py`, `screening details.xlsx`; `2. secondary screening/` — `Journal screening2.py`, `secondary screening details.xlsx` |
+| `4.1 Capped Stratified Sampling/` | `sampling stratified quota.py`, `Sampling_Execution.xlsx`, `Balance_and_Robustness.xlsx`; `388_Title_Abstract_Keywords_Body_289_Title_Body/` with the `388_Research_Samples/` and `289_Research_Samples/` scripts, keyword tables and lists |
+| `4.2 Keyword Extraction/` | `text preprocessing and TF-IDF.py`, the per-journal keyword workbooks, `Unified-Criteria Recheck/`; the Basic Corpus and the consent script |
+| `4.3 KJ Method/` | `A Three-level coding of global design education keywords.docx`, `Unified_Coding_Dictionary.xlsx`, `Literature list by major category and sub-category.xlsx`, `Top 100 keywords per cluster.xlsx`, `Sensitivity Analysis 677 vs 1789/` |
+| `5.1 Overall Evolution of Research Topics/` | `Article_Share_Distribution_of_Six_Major_Theme_Clusters_Across_Five_Stages.xlsx`, `Keyword Extraction by Stage_TF-IDF.py`, `NEW TOP 30.csv` |
+| `5.2 Cluster Hotspot Transition Terms/` | `1 top50_stage_tfidf.py`, `2 Top 50 keywords per stage by mean TF-IDF.docx`, `Cluster_Excluded_Terms_List.xlsx`, `Final_20_Retained_Terms.xlsx`, `S_Ranking_Table_by_Cluster_and_Stage.xlsx`, `stage_transition.py`, `weight_robustness.py` |
+| `5.3 Core Topics by Stage/` | `Mid_Level_Sub_Topic_Share_Data_by_Stage.xlsx`, `Stage_Share_Change_Period_on_Period.xlsx`, `stage_share_change.py` |
+| `5.4 Topic diversity analysis/` | `Copy of 107_sub-topic distribution and SDI across five stages.xlsx`, `SDI_overall_five stages.xlsx`, `SDI trend regression_transformed.xlsx`, `sdi_full_analysis.py` |
 
 ## Running the scripts
 
-Each script carries its usage and requirements in its module docstring. From the
-stage folder:
-
-```bash
-python "Journal screening.py"
-python "Journal screening2.py"
-python "text preprocessing and TF-IDF.py"
-python "sampling stratified quota.py"
-```
-
-Dependencies: `openpyxl` for the screening and sampling stages; `spaCy` with
-`en_core_web_sm`, the NLTK English stopword list and `scikit-learn` for the
-TF-IDF stage.
+Each script carries its usage and requirements in its module docstring.
+Dependencies: `openpyxl` for the screening, sampling and chapter 5 stages;
+`spaCy` with `en_core_web_sm`, the NLTK English stopword list and `scikit-learn`
+for the TF-IDF stages; `numpy` for the SDI bootstrap.
 
 The scripts read the plain-text exports of the four journals, which are licensed
-material and are not included here. They expect the corpus as a
-`<journal>/<decade>/<year>/<article>.txt` tree; see the docstrings for the exact
-arguments.
+material and are not included here.
 
 ## Notes
 
-- Folder and file names match the version submitted with the manuscript,
-  including artefacts such as `Copy of …` and `(1)`; they were left untouched so
-  the repository can be checked against the paper.
-- Office metadata (`dc:creator`, `cp:lastModifiedBy`, company fields) was cleared
-  before publication; the content is unchanged.
-- **Replaced on 8 December 2026** with the authors' revised export: the numeric
-  prefixes were dropped from the script and workbook names (`01_`, `02_`, `03_`,
-  `13_`, `108_`, `130_`), and three documentation sheets were removed upstream —
-  `Overview` in `TFIDF_Keywords_EN.xlsx`, `Notes` and `02_Interpretation` in
-  `SDI trend regression_transformed.xlsx`, which now holds only
-  `01_Regression results`. Every data sheet and every other file is identical to
-  the previous upload.
+- **Full texts not included.** The 677 article files under
+  `4.1 …/388_Research_Samples/388_Title_Abstract_Keywords_Body_Research_Samples/`
+  and the 289 title+body samples under
+  `4.1 …/289_Research_Samples/289_Title_Body_Research_Samples/` are excluded.
+  Everything else in those folders (scripts, lists, keyword tables) is present.
+- **Contact list not included.** `388_Title_Abstract_Keywords_Body_List.xlsx`
+  holds the corresponding-author e-mail addresses of the sampled articles and
+  is excluded.
+- **Office metadata** (`dc:creator`, `cp:lastModifiedBy`, company fields) was
+  cleared. 28 workbooks arrived with a malformed `docProps/core.xml` (missing
+  namespace declarations); they were repaired so the files open normally, sheet
+  data untouched.
+- **Script paths**: local absolute paths (`/Users/…`, `C:/Users/…`, a WeChat
+  directory) were replaced with paths relative to the script or the repository.
+- Folder and file names match the author's export, including `Copy of …`.
 
 Licence: CC BY 4.0 — see the repository [`LICENSE`](../LICENSE).
